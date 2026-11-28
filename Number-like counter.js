@@ -33,9 +33,9 @@ class Counter {
 
 let c = new Counter();
 let d = new Counter();
-console.log(c == 0); //false
+console.log(c == 0); //true
 c.incr();
-console.log(c > d); //false
+console.log(c > d); //true
 console.log(c + d); //1
 console.log(c * d); //0
 c.incr();
